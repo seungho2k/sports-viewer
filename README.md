@@ -1,4 +1,4 @@
-# vdcomputation-final
+# sports-viewer
 
 A joint-centered sports video viewer.
 
