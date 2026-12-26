@@ -1,1 +1,1 @@
-![](docs/render.jpg)
+![](docs/render.png)
